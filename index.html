@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Elyna Footwear</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+  <!-- HEADER -->
+  <header class="bg-purple-700 text-white p-6 text-center text-3xl font-bold shadow-lg">
+    Elyna Footwear
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <div class="max-w-7xl mx-auto p-6">
+
+    <!-- SORT (STATIC) -->
+    <div class="mb-6">
+      <select class="p-2 border rounded-md shadow-sm">
+        <option>Sort by: Price Low to High</option>
+        <option>Sort by: Price High to Low</option>
+        <option>Sort by: Rating</option>
+      </select>
+    </div>
+
+    <h2 class="text-2xl font-bold mb-6">Our Products</h2>
+
+    <!-- PRODUCT GRID -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+      <!-- PRODUCT CARD -->
+      <div class="bg-white p-4 rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition duration-300">
+        <img src="jewellary.jpg" class="w-full h-48 object-cover rounded-lg">
+
+        <h3 class="font-bold text-lg mt-4">Jewellery</h3>
+        <p class="text-gray-600">Ksh 1,200</p>
+
+        <div class="text-yellow-500 text-lg mt-1">
+          ★ ★ ★ ★ ☆
+        </div>
+
+        <div class="flex gap-2 mt-4">
+          <label for="modal1" class="bg-purple-600 text-white px-4 py-2 rounded-md cursor-pointer hover:bg-purple-800 transition">
+            View Details
+          </label>
+          <button class="bg-gray-800 text-white px-4 py-2 rounded-md hover:bg-black transition">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- SNEAKERS -->
+      <div class="bg-white p-4 rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition duration-300">
+        <img src="sneaker.jpg" class="w-full h-48 object-cover rounded-lg">
+
+        <h3 class="font-bold text-lg mt-4">Sneakers</h3>
+        <p class="text-gray-600">Ksh 3,300</p>
+
+        <div class="text-yellow-500 text-lg mt-1">
+          ★ ★ ★ ★ ★
+        </div>
+
+        <button class="bg-gray-800 text-white px-4 py-2 rounded-md mt-4 hover:bg-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- RUBBER SHOES -->
+      <div class="bg-white p-4 rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition duration-300">
+        <img src="rubbershoes.jpg" class="w-full h-48 object-cover rounded-lg">
+
+        <h3 class="font-bold text-lg mt-4">Rubber Shoes</h3>
+        <p class="text-gray-600">Ksh 2,600</p>
+
+        <div class="text-yellow-500 text-lg mt-1">
+          ★ ★ ★ ★ ☆
+        </div>
+
+        <button class="bg-gray-800 text-white px-4 py-2 rounded-md mt-4 hover:bg-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- SLING BACKS -->
+      <div class="bg-white p-4 rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition duration-300">
+        <img src="slingbacks.jpg" class="w-full h-48 object-cover rounded-lg">
+
+        <h3 class="font-bold text-lg mt-4">Sling back Shoes</h3>
+        <p class="text-gray-600">Ksh 3,000</p>
+
+        <div class="text-yellow-500 text-lg mt-1">
+          ★ ★ ★ ★ ☆
+        </div>
+
+        <button class="bg-gray-800 text-white px-4 py-2 rounded-md mt-4 hover:bg-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- BAGS -->
+      <div class="bg-white p-4 rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition duration-300">
+        <img src="bags.jpg" class="w-full h-48 object-cover rounded-lg">
+
+        <h3 class="font-bold text-lg mt-4">Bags</h3>
+        <p class="text-gray-600">Ksh 3,000</p>
+
+        <div class="text-yellow-500 text-lg mt-1">
+          ★ ★ ★ ★ ★
+        </div>
+
+        <button class="bg-gray-800 text-white px-4 py-2 rounded-md mt-4 hover:bg-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- MESH BALLERINA -->
+      <div class="bg-white p-4 rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition duration-300">
+        <img src="meshedballerinas.jpg" class="w-full h-48 object-cover rounded-lg">
+        <h3 class="font-bold text-lg mt-4">Mesh Ballerina Shoes</h3>
+        <p class="text-gray-600">Ksh 3,500</p>
+
+        <div class="text-yellow-500 text-lg mt-1">
+          ★ ★ ★ ★ ★
+        </div>
+
+        <button class="bg-gray-800 text-white px-4 py-2 rounded-md mt-4 hover:bg-black transition">
+          Add to Cart
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- STATIC CART SIDEBAR -->
+  <div class="fixed right-0 top-0 h-full w-64 bg-white shadow-xl p-6 hidden md:block">
+    <h3 class="text-xl font-bold mb-4">Shopping Cart</h3>
+    <p class="text-gray-500">Your cart items will appear here.</p>
+    <p class="mt-4 font-bold">Total: Ksh 0</p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-purple-700 text-white text-center p-4 mt-10">
+    © 2026 Elyna Footwear. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
